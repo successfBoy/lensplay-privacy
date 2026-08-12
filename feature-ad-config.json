@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "defaultRule": {
+    "mode": "EveryNthOpen",
+    "opensPerAd": 3,
+    "minIntervalMinutes": 10
+  },
+  "moduleRules": {},
+  "rewardsRequiredForPass": 3,
+  "passDurationHours": 168,
+  "loadTimeoutMs": 5000,
+  "entryDebounceMs": 600
+}
