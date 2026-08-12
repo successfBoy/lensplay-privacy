@@ -19,11 +19,11 @@
 <body>
 
 <h1>隐私政策(Privacy Policy)</h1>
-<p class="updated">生效日期 / Effective date: 2026-07-22</p>
+<p class="updated">生效日期 / Effective date: 2026-08-12</p>
 
 <h2>1. 概述</h2>
 <p>
-LensPlay: Smart Camera(包名:com.dcz.patterncamera,以下简称"本应用")由 dcz 团队开发。本应用是一款纯端侧运行的相机工具应用,核心功能(拍照、拍摄、姿态/手势识别等)均在设备本地处理,<strong>不会将您的照片、视频、音频或摄像头画面上传到任何服务器</strong>。本应用没有账号注册或登录系统。
+LensPlay: Smart Camera(包名:com.dcz.patterncamera,以下简称"本应用")由 dcz 团队开发。本应用的照片、视频、音频、摄像头画面、文字识别和翻译均在设备本地处理,<strong>不会将这些内容上传到我们的服务器或第三方服务器</strong>。水印相机在您主动授权位置后会通过 Android 地理编码能力生成地址，具体见第 3 节。本应用没有账号注册或登录系统，也不启用应用数据云备份。
 </p>
 
 <h2>2. 我们请求的权限及用途</h2>
@@ -31,44 +31,50 @@ LensPlay: Smart Camera(包名:com.dcz.patterncamera,以下简称"本应用")由 
 <tr><th>权限</th><th>用途</th></tr>
 <tr><td>相机(CAMERA)</td><td>用于拍照、录像及本应用核心的姿态/手势识别功能,处理过程全部在设备本地完成,不上传、不留存于任何服务器</td></tr>
 <tr><td>录音(RECORD_AUDIO)</td><td>用于录制视频时的音频采集,同样仅在本地处理</td></tr>
+<tr><td>位置(ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION,可选)</td><td>仅在您使用水印相机并授权后,用于生成地址水印。拒绝授权不影响时间水印和其他核心功能</td></tr>
 <tr><td>存储(WRITE_EXTERNAL_STORAGE,仅 Android 9 及以下)</td><td>用于将拍摄的照片/视频保存到您设备的相册</td></tr>
 <tr><td>震动(VIBRATE)</td><td>用于操作反馈提示</td></tr>
-<tr><td>前台服务(FOREGROUND_SERVICE / FOREGROUND_SERVICE_CAMERA)</td><td>用于保证相机相关功能在使用过程中稳定运行</td></tr>
 </table>
 
-<h2>3. 广告服务</h2>
+<h2>3. 位置与地址服务</h2>
+<p>
+当您在水印相机中授权位置后，本应用会读取设备提供的粗略或精确位置，并调用 Android `Geocoder` 将坐标转换为地址文字。地理编码请求可能由设备制造商或系统配置的地理编码服务处理，具体取决于您的设备。本应用不会将位置用于广告、分析或用户画像，不保存位置历史，也不会调用第三方天气 API。您可以拒绝位置权限并继续使用仅含时间的水印。
+</p>
+
+<h2>4. 广告服务与您的选择</h2>
 <p>
 本应用集成了 Google AdMob(Google Mobile Ads SDK)用于展示广告。AdMob 可能会收集广告标识符(Advertising ID)、设备信息等数据,并与 Google 共享,用于广告投放、频次控制及效果衡量。您可以在设备的系统设置中重置或删除广告标识符,或调整个性化广告偏好。详见 Google 的
 <a href="https://policies.google.com/technologies/ads" target="_blank">广告技术隐私政策</a> 和
 <a href="https://policies.google.com/privacy" target="_blank">Google 隐私权政策</a>。
 </p>
+<p>在适用地区，本应用使用 Google User Messaging Platform 展示同意或选择界面。您可以拒绝适用的数据处理，也可以通过应用内“关于与隐私”中的广告隐私选项重新管理选择。</p>
 
-<h2>4. 我们不会做的事</h2>
+<h2>5. 我们不会做的事</h2>
 <ul>
-<li>不会将您的照片、视频、录音上传到我们的服务器(本应用没有自建服务器,也不做任何服务端处理)</li>
+<li>不会将您的照片、视频、录音、摄像头画面或识别内容上传到服务器</li>
 <li>不会向第三方出售您的个人数据</li>
 <li>不会要求您注册账号或提供身份信息</li>
 </ul>
 
-<h2>5. 儿童隐私</h2>
+<h2>6. 儿童隐私</h2>
 <p>本应用不专门面向 13 周岁以下儿童设计,也不会有意收集儿童的个人信息。</p>
 
-<h2>6. 数据安全</h2>
-<p>由于本应用不将敏感数据(相机/麦克风采集内容)传输至服务器,相关数据始终保留在您的设备本地,由操作系统的常规权限与存储安全机制保护。</p>
+<h2>7. 数据安全与保留</h2>
+<p>相机和麦克风采集内容保留在设备本地，由操作系统的权限与存储安全机制保护。位置仅在您授权并使用地址水印时按需处理，本应用不保存位置历史。应用私有数据不启用 Android 云备份。</p>
 
-<h2>7. 政策更新</h2>
+<h2>8. 政策更新</h2>
 <p>我们可能会不时更新本隐私政策。若有重大变更,我们会通过应用商店更新说明或应用内提示告知您。</p>
 
-<h2>8. 联系我们</h2>
+<h2>9. 联系我们</h2>
 <p>如对本隐私政策有任何疑问,请通过邮箱联系我们:<a href="mailto:lipengcheng8616@gmail.com">lipengcheng8616@gmail.com</a></p>
 
 <div class="lang-section">
 <h1>Privacy Policy (English)</h1>
-<p class="updated">Effective date: 2026-07-22</p>
+<p class="updated">Effective date: 2026-08-12</p>
 
 <h2>1. Overview</h2>
 <p>
-LensPlay: Smart Camera (package: com.dcz.patterncamera, "the App") is developed by the dcz team. The App is a fully on-device camera tool. Core features (photo/video capture, pose/gesture recognition, etc.) are processed entirely on your device. <strong>We do not upload your photos, videos, audio, or camera feed to any server.</strong> The App has no account registration or login system.
+LensPlay: Smart Camera (package: com.dcz.patterncamera, "the App") is developed by the dcz team. Photos, videos, audio, camera feeds, text recognition, and translation are processed on your device. <strong>We do not upload this content to our servers or third-party servers.</strong> If you grant location access in Watermark Camera, Android geocoding is used to generate an address as described in Section 3. The App has no account registration or login system and does not enable cloud backup of app data.
 </p>
 
 <h2>2. Permissions We Request</h2>
@@ -76,35 +82,41 @@ LensPlay: Smart Camera (package: com.dcz.patterncamera, "the App") is developed 
 <tr><th>Permission</th><th>Purpose</th></tr>
 <tr><td>Camera</td><td>Used for photo/video capture and on-device pose/gesture recognition features. All processing happens locally; nothing is uploaded or stored on any server.</td></tr>
 <tr><td>Record Audio</td><td>Used to capture audio when recording video, processed locally only.</td></tr>
+<tr><td>Approximate / Precise Location (optional)</td><td>Used only after you grant access in Watermark Camera to generate an address watermark. Denying access does not affect time watermarks or other core features.</td></tr>
 <tr><td>Storage (Android 9 and below)</td><td>Used to save captured photos/videos to your device's gallery.</td></tr>
 <tr><td>Vibrate</td><td>Used for interaction feedback.</td></tr>
-<tr><td>Foreground Service (Camera)</td><td>Used to keep camera-related features running reliably while in use.</td></tr>
 </table>
 
-<h2>3. Advertising</h2>
+<h2>3. Location and Address Services</h2>
+<p>
+After you grant location access in Watermark Camera, the App reads the approximate or precise location supplied by your device and calls Android `Geocoder` to convert coordinates into address text. A geocoding provider configured by your device manufacturer or operating system may process this request. The App does not use location for advertising, analytics, or profiling, does not retain location history, and does not call a third-party weather API. You can deny location access and continue using time-only watermarks.
+</p>
+
+<h2>4. Advertising and Your Choices</h2>
 <p>
 The App integrates Google AdMob (Google Mobile Ads SDK) to display ads. AdMob may collect the Advertising ID and device information, and share it with Google for ad delivery, frequency capping, and measurement. You can reset/delete your Advertising ID or adjust personalized ad preferences in your device settings. See Google's
 <a href="https://policies.google.com/technologies/ads" target="_blank">Ads Technology Privacy Policy</a> and
 <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> for details.
 </p>
+<p>Where required, the App uses Google's User Messaging Platform to present consent or choice controls. You may reject applicable processing and can revisit your choices through the ad privacy options under “About &amp; Privacy” in the App.</p>
 
-<h2>4. What We Don't Do</h2>
+<h2>5. What We Don't Do</h2>
 <ul>
-<li>We do not upload your photos, videos, or audio to our servers (we have no backend server and perform no server-side processing).</li>
+<li>We do not upload your photos, videos, audio, camera feed, or recognized content to any server.</li>
 <li>We do not sell your personal data to third parties.</li>
 <li>We do not require account registration or identity information.</li>
 </ul>
 
-<h2>5. Children's Privacy</h2>
+<h2>6. Children's Privacy</h2>
 <p>The App is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 
-<h2>6. Data Security</h2>
-<p>Because the App does not transmit sensitive data (camera/microphone content) to any server, such data stays on your device, protected by the operating system's standard permission and storage security mechanisms.</p>
+<h2>7. Data Security and Retention</h2>
+<p>Camera and microphone content remains on your device and is protected by the operating system's permission and storage security mechanisms. Location is processed only when you grant access and use address watermarks, and the App does not retain location history. Android cloud backup is disabled for private app data.</p>
 
-<h2>7. Changes to This Policy</h2>
+<h2>8. Changes to This Policy</h2>
 <p>We may update this privacy policy from time to time. Material changes will be communicated via app store release notes or in-app notice.</p>
 
-<h2>8. Contact Us</h2>
+<h2>9. Contact Us</h2>
 <p>If you have any questions about this privacy policy, please contact us at: <a href="mailto:lipengcheng8616@gmail.com">lipengcheng8616@gmail.com</a></p>
 </div>
 
